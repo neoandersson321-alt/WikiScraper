@@ -4,14 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5762bc82-2b7e-4c1a-9791-784cbb493cf2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/WikiScraper.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="5762bc82-2b7e-4c1a-9791-784cbb493cf2" name="Changes" comment="Add a new project to Git">
       <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Testing.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,65 +15,82 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "neoandersson321-alt"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/neoandersson321-alt/WikiScraper.git",
+    "accountId": "97f7ba28-f6cf-4f8c-992d-0292737f9134"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.042430179049908" />
-      <entry key="MS500" value="1.6835412816448518" />
-      <entry key="S2" value="3.7168745850894824" />
-      <entry key="S5" value="7.326820143773751" />
-      <entry key="S10" value="10.429748566994169" />
-      <entry key="S30" value="13.757742017555636" />
-      <entry key="S60" value="14.821240973049399" />
-      <entry key="M2" value="15.395383058122214" />
-      <entry key="M5" value="15.75438413676279" />
-      <entry key="M10" value="15.8765542886561" />
-      <entry key="M15" value="15.91756040989347" />
-      <entry key="M30" value="15.958708799333895" />
-      <entry key="H1" value="15.979336514238938" />
-      <entry key="H2" value="15.989663781501836" />
-      <entry key="H4" value="15.994830771313458" />
-      <entry key="D1" value="15.999138306362884" />
-      <entry key="W1" value="15.999876897099675" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000219410902567" />
+      <entry key="S2" value="1.1773040450450412" />
+      <entry key="S5" value="2.4582795711893777" />
+      <entry key="S10" value="4.285187415330685" />
+      <entry key="S30" value="7.238043659370523" />
+      <entry key="S60" value="8.911308036472601" />
+      <entry key="M2" value="11.573755762786746" />
+      <entry key="M5" value="16.805864756621602" />
+      <entry key="M10" value="20.426201733803236" />
+      <entry key="M15" value="22.018137790636608" />
+      <entry key="M30" value="23.860991083353294" />
+      <entry key="H1" value="24.89032561596493" />
+      <entry key="H2" value="25.436876757250403" />
+      <entry key="H4" value="25.94820478857192" />
+      <entry key="D1" value="37.4249062619912" />
+      <entry key="W1" value="48.36055712221169" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.167269053951623E-12" />
+      <entry key="MS500" value="0.004106144176123853" />
+      <entry key="S2" value="0.2531387018376232" />
+      <entry key="S5" value="0.5772227232727458" />
+      <entry key="S10" value="0.7597517510823821" />
+      <entry key="S30" value="0.9124811534812246" />
+      <entry key="S60" value="0.9552387939574192" />
+      <entry key="M2" value="0.9773631842654087" />
+      <entry key="M5" value="0.9908830291709527" />
+      <entry key="M10" value="0.995431077057047" />
+      <entry key="M15" value="0.9969517271980594" />
+      <entry key="M30" value="0.9984747003294874" />
+      <entry key="H1" value="0.9992370591253544" />
+      <entry key="H2" value="0.9996184567750609" />
+      <entry key="H4" value="0.9998092101871542" />
+      <entry key="D1" value="0.9999681991697342" />
+      <entry key="W1" value="0.9999954569623307" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9925018809764818" />
-      <entry key="MS500" value="1.6652170606629613" />
-      <entry key="S2" value="3.705958464476178" />
-      <entry key="S5" value="7.317962588153974" />
-      <entry key="S10" value="10.423307004077667" />
-      <entry key="S30" value="13.754854215007496" />
-      <entry key="S60" value="14.819676885721288" />
-      <entry key="M2" value="15.394568408195594" />
-      <entry key="M5" value="15.754050099159302" />
-      <entry key="M10" value="15.8763858764879" />
-      <entry key="M15" value="15.917447823183966" />
-      <entry key="M30" value="15.958652349436479" />
-      <entry key="H1" value="15.97930825004595" />
-      <entry key="H2" value="15.98964963958066" />
-      <entry key="H4" value="15.994823697894997" />
-      <entry key="D1" value="15.999137127118289" />
-      <entry key="W1" value="15.999876728627795" />
+      <entry key="MS100" value="2.5275022554721116E-4" />
+      <entry key="MS500" value="0.19085424733606104" />
+      <entry key="S2" value="0.919879572007374" />
+      <entry key="S5" value="2.6680205872570437" />
+      <entry key="S10" value="4.805533372392025" />
+      <entry key="S30" value="8.053272896898529" />
+      <entry key="S60" value="9.815281250036602" />
+      <entry key="M2" value="12.524734179212496" />
+      <entry key="M5" value="17.785963643518564" />
+      <entry key="M10" value="21.416190456214956" />
+      <entry key="M15" value="23.011448510886048" />
+      <entry key="M30" value="24.857638378386685" />
+      <entry key="H1" value="25.8886471362447" />
+      <entry key="H2" value="26.43603696877146" />
+      <entry key="H4" value="26.947784672067993" />
+      <entry key="D1" value="38.4248355453559" />
+      <entry key="W1" value="49.36054692542776" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -97,7 +110,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "Testing",
     "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "/Users/neoandersson/PycharmProjects/WikiScraper",
     "node.js.detected.package.eslint": "true",
@@ -105,10 +118,19 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.venv" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -123,11 +145,46 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1782568444199</updated>
-      <workItem from="1782568445203" duration="673000" />
+      <workItem from="1782568445203" duration="2486000" />
     </task>
+    <task id="LOCAL−00001" summary="Add a new project to Git">
+      <option name="closed" value="true" />
+      <created>1782569198543</created>
+      <option name="number" value="LOCAL−00001" />
+      <option name="presentableId" value="LOCAL−00001" />
+      <updated>1782569198543</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="Testing" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add a new project to Git" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add a new project to Git" />
   </component>
 </project>
